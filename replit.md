@@ -18,7 +18,7 @@ The app is served by `server.py` using Python's built-in `http.server`. The work
 
 ## Vehicles
 
-9 vehicles currently listed: Dacia Duster, Renault Megane, Range Rover Sport, Audi Q3, Ford Focus, Hyundai Tucson, Hyundai Accent, Peugeot 2008, Mercedes GLC 220d.
+10 vehicles currently listed: Dacia Duster, Renault Megane, Range Rover Sport, Audi Q3, Ford Focus, Ford Kuga, Hyundai Tucson, Hyundai Accent, Peugeot 2008, Mercedes GLC 220d.
 
 Vehicle data (specs, images, pricing) lives in the `VEHICLES` object in `js/vehicule.js`.
 
