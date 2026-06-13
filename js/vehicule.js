@@ -53,7 +53,7 @@
       marque: 'Hyundai', modele: 'Accent', titre: 'Hyundai Accent', sousTitre: 'Modèle 2022',
       annee: '2022', prix: '160 000', carburant: 'Diesel', boite: 'Manuelle', km: '78 000 km',
       badge: '', badgeColor: '#dc2626',
-      images: ['86cd121a-9b41-4ee2-a1e9-c8e0046e71ee.jpg'],
+      images: ['86cd121a-9b41-4ee2-a1e9-c8e0046e71ee.jpg','accent-01.jpg','accent-02.jpg','accent-03.jpg','accent-04.jpg','accent-05.jpg','accent-06.jpg','accent-07.jpg','accent-08.jpg','accent-09.jpg'],
       description: "Berline compacte économique et fiable, la Hyundai Accent offre un grand coffre et une consommation maîtrisée. Parfaite pour la ville comme pour les déplacements quotidiens.",
       specs: { 'Carrosserie':'Berline','Carburant':'Diesel','Transmission':'Manuelle','Cylindrée':'1.4 MPI','Puissance fiscale':'6 CV','Kilométrage':'78 000 km','Année':'2022','Portes':'4','Places':'5','Couleur':'Blanc','Consommation':'6,0 L/100 km','État':'Très bon','Garantie':'Disponible' }
     },
