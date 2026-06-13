@@ -1,11 +1,11 @@
 (function () {
-  const IMG = 'https://api.moda.app/api/v2/images/ref/';
+  const IMG = '/images/';
   const VEHICLES = {
     duster: {
       marque: 'Dacia', modele: 'Duster', titre: 'Dacia Duster', sousTitre: 'Modèle 2023',
       annee: '2023', prix: '192 000', carburant: 'Diesel', boite: 'Manuelle', km: '41 000 km',
       badge: 'En Vedette', badgeColor: '#dc2626',
-      images: ['56e78e11-e58b-451a-a5b0-0ab18e5da09a?v=b4683567','1f56baf4-5f0b-4a92-82c8-9e8b65439407?v=26297b72','e432011e-851c-4a7c-b685-9c32e6445fc6?v=4dbc37cb','b68da8c8-199a-4a84-9970-d4499f0a8e8c?v=6624b0b4','e841ab06-a967-4f29-baf9-65fa72e9b2df?v=9b54602d','b00e91ea-90b9-4cba-a7e6-aae09d812811?v=ebedfbed','35c60bde-e3f3-4039-878f-3241b89f7aef?v=342a29e3','b857c9f1-32c2-485c-af6a-32dfd8b6f384?v=41fa67a3','d3dacf33-e197-411f-844f-f7de3550fbdd?v=a2a103a6'],
+      images: ['56e78e11-e58b-451a-a5b0-0ab18e5da09a.png'],
       description: "Le Dacia Duster allie robustesse et polyvalence. Idéal pour la ville comme pour les routes marocaines, ce SUV diesel manuel offre un excellent rapport qualité-prix, un grand coffre et une consommation maîtrisée.",
       specs: { 'Carrosserie':'SUV','Carburant':'Diesel','Transmission':'Manuelle','Cylindrée':'1.5 dCi','Puissance fiscale':'6 CV','Kilométrage':'41 000 km','Année':'2023','Portes':'5','Places':'5','Couleur':'Bleu','Consommation':'5,3 L/100 km','État':'Excellent','Garantie':'Disponible' }
     },
@@ -13,7 +13,7 @@
       marque: 'Renault', modele: 'Megane', titre: 'Renault Megane', sousTitre: 'Modèles 2021 & 2022',
       annee: '2021-2022', prix: '190 000', carburant: 'Diesel', boite: 'Manuelle', km: '115 000 km (2021) / 46 000 km (2022)',
       badge: '', badgeColor: '#dc2626',
-      images: ['39a1d448-032e-4dc3-b085-735ddd733eb6?v=0d0f52f5','2090fde4-7d9a-4a9c-8ace-940fe828b6b8?v=60edb35a','21bb91f2-88cf-4bf7-8fb5-ca083ebdf152?v=6ef322b5','d739eddb-0a24-476f-a786-549445693f1e?v=e17a89b6','723c5318-7bbe-4ac5-8401-20711315e4f5?v=a1c52774','989882b0-452e-49bb-a906-8bf82380ed26?v=dcd7d122','997ed7c5-3d6e-452f-b000-b643a403df75?v=5af6de5e','2c209ada-07bd-4382-b4e0-55c047897b60?v=dd126e90','42b8c6c7-723a-4772-a275-cea07c46d25d?v=ddee19e3','8d82aaf4-727d-4abd-b2a3-cf45f932c35d?v=e0d56a13','a8e06240-c8ef-4567-b78c-57c42ae29fb4?v=74e4b41c','99443df9-58dd-4d5b-839e-76960e2cbf94?v=81488203','53293b71-f662-4d0c-9305-af1e0213e9be?v=5903a5ab','be367e4a-bd8f-4430-8ceb-ff2654a6834d?v=a845cbb9','b06d055a-fc80-452c-9f2a-0ea54efabd8a?v=1ad13e7d','f54c7ffb-48f9-4b6e-8a84-e342d74806f1?v=ebc1b4cd'],
+      images: ['39a1d448-032e-4dc3-b085-735ddd733eb6.jpg'],
       description: "Berline élégante et confortable, la Renault Megane offre une conduite dynamique et un habitacle spacieux. Disponible en modèles 2021 et 2022, diesel avec boîte manuelle.",
       specs: { 'Carrosserie':'Berline','Carburant':'Diesel','Transmission':'Manuelle','Cylindrée':'1.5 dCi','Puissance fiscale':'6 CV','Kilométrage':'115 000 km (2021) / 46 000 km (2022)','Année':'2021 & 2022','Portes':'5','Places':'5','Couleur':'Gris','Consommation':'6,0 L/100 km','État':'Excellent','Garantie':'Disponible' }
     },
@@ -21,7 +21,7 @@
       marque: 'Range Rover', modele: 'Sport', titre: 'Range Rover Sport', sousTitre: 'Modèle 2019',
       annee: '2019', prix: '348 000', carburant: 'Diesel', boite: 'Automatique', km: '145 000 km',
       badge: 'Offre Spéciale', badgeColor: '#ef4444',
-      images: ['38e76d7a-5603-454d-8ffa-f02ea48e3bc5?v=0c1546f5','0b99b247-79f7-430a-812d-57b16768bcd3?v=33a4d7a0','c57fa35e-ca88-4947-b9d1-c3fe40cf1bb9?v=7b91063e','6be0548e-6f56-4c44-9744-0572c7b708fe?v=8d6628ff','37ed099c-721a-4742-8f60-23708e68401f?v=27a21e76','4e4c7b49-736b-4273-b7e3-60cd5533a1bd?v=3005c999','a03f5115-9f78-4116-a170-c21098c00c22?v=1beb1e9a','d3d0e6cf-9b7a-4023-bda0-be53d2953a8e?v=be0477ad','3be2ae64-f55b-41e6-a1bd-f0acf453f98f?v=86e93028'],
+      images: ['38e76d7a-5603-454d-8ffa-f02ea48e3bc5.jpg'],
       description: "SUV premium par excellence, le Range Rover Sport conjugue luxe, performance et présence sur la route. Finitions haut de gamme et transmission intégrale.",
       specs: { 'Carrosserie':'SUV Premium','Carburant':'Diesel','Transmission':'Automatique','Cylindrée':'2.0 D200','Puissance fiscale':'12 CV','Transmission intégrale':'4x4','Kilométrage':'145 000 km','Année':'2019','Portes':'5','Places':'5','Couleur':'Gris Argent','Consommation':'8,0 L/100 km','État':'Excellent','Garantie':'Disponible' }
     },
@@ -29,7 +29,7 @@
       marque: 'Audi', modele: 'Q3', titre: 'Audi Q3', sousTitre: 'Modèle 2019',
       annee: '2019', prix: '274 000', carburant: 'Diesel', boite: 'Automatique', km: '103 000 km',
       badge: 'En Vedette', badgeColor: '#dc2626',
-      images: ['760a4947-7799-4a2d-ab00-7b3fdd1e18ce?v=b22992d8','4333ecdd-75e4-44b0-a7b8-20035b775b64?v=9854a2a3','bdd5535c-1797-4bb4-9549-906fc882158a?v=62e9c711','c1b2f652-02ac-4028-84a4-1a13d4840e41?v=a1f4ea76','c657f8a2-8ffa-47fc-a28c-cc28e3f5d757?v=121f72e8','31722c88-969c-4096-b5b8-c29d16104665?v=ca3d7616'],
+      images: ['4274a0ed-1491-4ddd-be1b-108c57868bc3.jpg'],
       description: "SUV compact premium allemand, l'Audi Q3 séduit par sa qualité de fabrication, son cockpit numérique et son comportement routier raffiné. Diesel automatique.",
       specs: { 'Carrosserie':'SUV Premium','Carburant':'Diesel','Transmission':'Automatique','Cylindrée':'2.0 TDI','Puissance fiscale':'8 CV','Kilométrage':'103 000 km','Année':'2019','Portes':'5','Places':'5','Couleur':'Gris','Consommation':'6,5 L/100 km','État':'Excellent','Garantie':'Disponible' }
     },
@@ -37,7 +37,7 @@
       marque: 'Ford', modele: 'Focus', titre: 'Ford Focus', sousTitre: 'Modèle 2021',
       annee: '2021', prix: '172 000', carburant: 'Diesel', boite: 'Manuelle', km: '112 000 km',
       badge: '', badgeColor: '#dc2626',
-      images: ['3be15352-5fcb-4aee-97bf-af1924ca9250?v=4a2e9899','843cde84-241a-4d49-b762-7682c0ae0206?v=a32db779','d1dc2dd8-2fc5-464c-9f47-9f1ac9ad6a2c?v=f4cac39d','6214d83f-b438-4d15-a886-219658ef8d4b?v=c635aa49','fd4fd0a0-37a4-45db-9ec3-485206d02298?v=27c496a2','8cd368a7-6b83-44d8-b7eb-3b7ff60e8d17?v=8b947ef8'],
+      images: ['3be15352-5fcb-4aee-97bf-af1924ca9250.jpg'],
       description: "Compacte polyvalente et fiable, la Ford Focus offre un excellent comportement routier et un habitacle confortable. Motorisation diesel sobre avec boîte manuelle, idéale au quotidien comme sur route.",
       specs: { 'Carrosserie':'Compacte','Carburant':'Diesel','Transmission':'Manuelle','Cylindrée':'1.5 TDCi','Puissance fiscale':'6 CV','Kilométrage':'112 000 km','Année':'2021','Portes':'5','Places':'5','Couleur':'Gris Argent','Consommation':'5,5 L/100 km','État':'Très bon','Garantie':'Disponible' }
     },
@@ -45,7 +45,7 @@
       marque: 'Hyundai', modele: 'Tucson', titre: 'Hyundai Tucson', sousTitre: 'Modèle 2020',
       annee: '2020', prix: '245 000', carburant: 'Diesel', boite: 'Manuelle', km: '124 000 km',
       badge: 'En Vedette', badgeColor: '#dc2626',
-      images: ['90cf911b-9d4f-4d31-a96e-54ea7160fd7a?v=060902a4','052523ed-a70d-4d11-8577-1e8212f8afc7?v=c501c279','65910ad6-c3a6-4125-bb8a-a773a7a99343?v=0fdf0ff5','fb017065-f762-42f2-b9c8-cf061371ea49?v=0be0243c','4791f945-0bf5-42b9-bb4e-6bb4fd594085?v=68cd0f69','52ff5591-0675-4a70-bd47-b3f6a3128150?v=f3a18393','d4e07786-8a1b-4c82-8058-b110cb1ef24e?v=76b5e7da','52e862ac-679a-4aa6-a6c1-5d951dbe9a38?v=23d29af8'],
+      images: ['90cf911b-9d4f-4d31-a96e-54ea7160fd7a.jpg'],
       description: "SUV spacieux et moderne, le Hyundai Tucson conjugue confort, technologie et fiabilité. Motorisation diesel manuelle, idéale pour la famille et les longs trajets.",
       specs: { 'Carrosserie':'SUV','Carburant':'Diesel','Transmission':'Manuelle','Cylindrée':'1.6 CRDi','Puissance fiscale':'6 CV','Kilométrage':'124 000 km','Année':'2020','Portes':'5','Places':'5','Couleur':'Gris','Consommation':'5,8 L/100 km','État':'Excellent','Garantie':'Disponible' }
     },
@@ -53,7 +53,7 @@
       marque: 'Hyundai', modele: 'Accent', titre: 'Hyundai Accent', sousTitre: 'Modèle 2022',
       annee: '2022', prix: '160 000', carburant: 'Diesel', boite: 'Manuelle', km: '78 000 km',
       badge: '', badgeColor: '#dc2626',
-      images: ['b7610050-cafd-4d85-9bef-37db3f32c6b9?v=61331124','2d9463c1-07e8-4289-84d1-87d4aafa57d4?v=3924c9c6','0bf0a519-141e-42e1-93b7-b433e7d28002?v=ed718f64','6330fbd2-2adb-462e-bc84-8c7de75cc41b?v=770209ff','a4abca27-6425-497a-8ece-40fa6266948b?v=ae0532ef','851efcaf-d334-4afb-8480-ffdb18ff937d?v=f2a512f6','bb53b7c6-b515-4532-ae61-1560802d00f1?v=b501330c','0a6723f0-676d-467b-99b8-88f2a2630ca4?v=bbe28b44'],
+      images: ['86cd121a-9b41-4ee2-a1e9-c8e0046e71ee.jpg'],
       description: "Berline compacte économique et fiable, la Hyundai Accent offre un grand coffre et une consommation maîtrisée. Parfaite pour la ville comme pour les déplacements quotidiens.",
       specs: { 'Carrosserie':'Berline','Carburant':'Diesel','Transmission':'Manuelle','Cylindrée':'1.4 MPI','Puissance fiscale':'6 CV','Kilométrage':'78 000 km','Année':'2022','Portes':'4','Places':'5','Couleur':'Blanc','Consommation':'6,0 L/100 km','État':'Très bon','Garantie':'Disponible' }
     },
@@ -61,7 +61,7 @@
       marque: 'Peugeot', modele: '2008', titre: 'Peugeot 2008', sousTitre: 'Modèle 2023',
       annee: '2023', prix: '235 000', carburant: 'Diesel', boite: 'Manuelle', km: '70 000 km',
       badge: 'Nouvelle Arrivée', badgeColor: '#111111',
-      images: ['53182ea3-d5db-418f-abba-b3d47bb67028?v=43c23b28','7c2ca4cb-e93e-456f-9717-5425cdef5573?v=90aa78e9','57f7d0fc-cb6d-42f9-9a53-dc05ac233591?v=852131c1','ba652051-d83c-46f5-b6a9-a1453463b66b?v=04e00c7d','287a7ad5-bd12-4ce7-ac29-64b49a580746?v=bd1cfbe4','0b2ad911-6bc1-4fbf-8db0-3741a51262ef?v=b56dfaa1','d672d640-3bf5-4fc2-8edb-bea4ee661e04?v=27a2409c'],
+      images: ['53182ea3-d5db-418f-abba-b3d47bb67028.jpg'],
       description: "SUV urbain au design audacieux, le Peugeot 2008 séduit par son i-Cockpit moderne, son confort et sa faible consommation. Motorisation diesel manuelle, faible kilométrage.",
       specs: { 'Carrosserie':'SUV','Carburant':'Diesel','Transmission':'Manuelle','Cylindrée':'1.5 BlueHDi','Puissance fiscale':'6 CV','Kilométrage':'70 000 km','Année':'2023','Portes':'5','Places':'5','Couleur':'Bleu','Consommation':'4,5 L/100 km','État':'Excellent','Garantie':'Disponible' }
     },
@@ -69,7 +69,7 @@
       marque: 'Mercedes', modele: 'GLC 220d', titre: 'Mercedes GLC 220d', sousTitre: 'Modèle 2019',
       annee: '2019', prix: '345 000', carburant: 'Diesel', boite: 'Manuelle', km: '118 000 km',
       badge: 'Offre Spéciale', badgeColor: '#ef4444',
-      images: ['c29ee8fe-d59b-4ea0-b37b-e346cb8b91d2?v=782fcffa','157a8667-64e1-4842-830a-1050f21163b4?v=cc04cbfd','2e60ed21-8d61-4944-b75e-4dc725514f72?v=6ef589fa','b0aac5aa-50a0-4ece-977b-35fada1ed268?v=36803a2e','9fdd7b26-8cc2-49f7-98c9-a10a7a95e6fb?v=b26aca97','628de1bd-8d7c-49a3-93f0-967c7075e504?v=aa911fcb','38093468-616a-49f8-9316-ab97e16aa909?v=f0e9f6e1','4e3a14f6-40cd-47b7-a399-8ad38e165a0f?v=9c06be26','05ce63c7-e439-4d94-b78a-95004baff42f?v=664edb30'],
+      images: ['743c5f15-bc25-4e89-8ec4-c197b7e9c29a.jpg'],
       description: "SUV premium allemand, le Mercedes-Benz GLC 220d allie luxe, raffinement et performance. Finitions haut de gamme et conduite raffinée.",
       specs: { 'Carrosserie':'SUV Premium','Carburant':'Diesel','Transmission':'Manuelle','Cylindrée':'2.0 220d','Puissance fiscale':'9 CV','Kilométrage':'118 000 km','Année':'2019','Portes':'5','Places':'5','Couleur':'Gris Argent','Consommation':'6,2 L/100 km','État':'Excellent','Garantie':'Disponible' }
     }
@@ -106,7 +106,7 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-20">
         <a href="/" class="flex items-center gap-3">
-          <img src="https://api.moda.app/api/v2/images/ref/51612a7d-84cc-4c85-be1d-414e3c3d691a?v=ae22181b" alt="Auto Aouad" class="h-12 w-auto">
+          <img src="/images/51612a7d-84cc-4c85-be1d-414e3c3d691a.png" alt="Auto Aouad" class="h-12 w-auto">
           <span class="text-white font-bold text-xl sm:text-2xl tracking-tight">Auto Aouad</span>
         </a>
         <div class="flex items-center gap-3">

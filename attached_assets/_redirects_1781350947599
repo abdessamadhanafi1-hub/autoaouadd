@@ -1,0 +1,2 @@
+/pages/vehicule/*  /vehicule/:splat  301!
+/pages/*           /:splat           301!
