@@ -69,7 +69,7 @@
       marque: 'Peugeot', modele: '2008', titre: 'Peugeot 2008', sousTitre: 'Modèle 2023',
       annee: '2023', prix: '235 000', carburant: 'Diesel', boite: 'Manuelle', km: '70 000 km',
       badge: 'Nouvelle Arrivée', badgeColor: '#111111',
-      images: ['53182ea3-d5db-418f-abba-b3d47bb67028.jpg','p2008-01.jpg','p2008-02.jpg','p2008-03.jpg','p2008-04.jpg','p2008-05.jpg','p2008-06.jpg','p2008-07.jpg'],
+      images: ['p2008-main.jpg','53182ea3-d5db-418f-abba-b3d47bb67028.jpg','p2008-01.jpg','p2008-02.jpg','p2008-03.jpg','p2008-04.jpg','p2008-05.jpg','p2008-06.jpg','p2008-07.jpg'],
       description: "SUV urbain au design audacieux, le Peugeot 2008 séduit par son i-Cockpit moderne, son confort et sa faible consommation. Motorisation diesel manuelle, faible kilométrage.",
       specs: { 'Carrosserie':'SUV','Carburant':'Diesel','Transmission':'Manuelle','Cylindrée':'1.5 BlueHDi','Puissance fiscale':'6 CV','Kilométrage':'70 000 km','Année':'2023','Portes':'5','Places':'5','Couleur':'Bleu','Consommation':'4,5 L/100 km','État':'Excellent','Garantie':'Disponible' }
     },
