@@ -316,7 +316,7 @@
   document.getElementById('q-km').textContent = v.km;
   document.getElementById('q-boite').textContent = v.boite;
   document.getElementById('q-carburant').textContent = v.carburant;
-  document.getElementById('q-puissance').textContent = (v.specs && v.specs['Puissance']) || '—';
+  document.getElementById('q-puissance').textContent = (v.specs && v.specs['Puissance fiscale']) || '—';
   document.getElementById('carburant-tag').textContent = v.carburant;
   document.getElementById('description').textContent = v.description;
 
