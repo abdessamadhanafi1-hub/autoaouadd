@@ -69,7 +69,7 @@
       marque: 'Mercedes', modele: 'GLC 220d', titre: 'Mercedes GLC 220d', sousTitre: 'Modèle 2019',
       annee: '2019', prix: '345 000', carburant: 'Diesel', boite: 'Manuelle', km: '118 000 km',
       badge: 'Offre Spéciale', badgeColor: '#ef4444',
-      images: ['743c5f15-bc25-4e89-8ec4-c197b7e9c29a.jpg'],
+      images: ['743c5f15-bc25-4e89-8ec4-c197b7e9c29a.jpg','glc-01.jpg','glc-02.jpg','glc-03.jpg','glc-04.jpg','glc-05.jpg','glc-06.jpg','glc-07.jpg','glc-08.jpg','glc-09.jpg'],
       description: "SUV premium allemand, le Mercedes-Benz GLC 220d allie luxe, raffinement et performance. Finitions haut de gamme et conduite raffinée.",
       specs: { 'Carrosserie':'SUV Premium','Carburant':'Diesel','Transmission':'Manuelle','Cylindrée':'2.0 220d','Puissance fiscale':'9 CV','Kilométrage':'118 000 km','Année':'2019','Portes':'5','Places':'5','Couleur':'Gris Argent','Consommation':'6,2 L/100 km','État':'Excellent','Garantie':'Disponible' }
     }
