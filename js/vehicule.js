@@ -5,7 +5,7 @@
       marque: 'Dacia', modele: 'Duster', titre: 'Dacia Duster', sousTitre: 'Modèle 2023',
       annee: '2023', prix: '192 000', carburant: 'Diesel', boite: 'Manuelle', km: '41 000 km',
       badge: 'En Vedette', badgeColor: '#dc2626',
-      images: ['duster-01.jpg','duster-02.jpg','duster-03.jpg','duster-04.jpg','duster-05.jpg','duster-06.jpg','duster-07.jpg','duster-08.jpg'],
+      images: ['duster-main.jpg','duster-01.jpg','duster-02.jpg','duster-03.jpg','duster-04.jpg','duster-05.jpg','duster-06.jpg','duster-07.jpg','duster-08.jpg'],
       description: "Le Dacia Duster allie robustesse et polyvalence. Idéal pour la ville comme pour les routes marocaines, ce SUV diesel manuel offre un excellent rapport qualité-prix, un grand coffre et une consommation maîtrisée.",
       specs: { 'Carrosserie':'SUV','Carburant':'Diesel','Transmission':'Manuelle','Cylindrée':'1.5 dCi','Puissance fiscale':'6 CV','Kilométrage':'41 000 km','Année':'2023','Portes':'5','Places':'5','Couleur':'Bleu','Consommation':'5,3 L/100 km','État':'Excellent','Garantie':'Disponible' }
     },
