@@ -10,12 +10,12 @@
       specs: { 'Carrosserie':'SUV','Carburant':'Diesel','Transmission':'Manuelle','Cylindrée':'1.5 dCi','Puissance fiscale':'6 CV','Kilométrage':'41 000 km','Année':'2023','Portes':'5','Places':'5','Couleur':'Bleu','Consommation':'5,3 L/100 km','État':'Excellent','Garantie':'Disponible' }
     },
     megane: {
-      marque: 'Renault', modele: 'Megane', titre: 'Renault Megane', sousTitre: 'Modèles 2021 & 2022',
-      annee: '2021-2022', prix: '190 000', carburant: 'Diesel', boite: 'Manuelle', km: '115 000 km (2021) / 46 000 km (2022)',
-      badge: 'Vendu (2021)', badgeColor: '#374151',
+      marque: 'Renault', modele: 'Megane', titre: 'Renault Megane', sousTitre: 'Modèle 2022',
+      annee: '2022', prix: '190 000', carburant: 'Diesel', boite: 'Manuelle', km: '46 000 km',
+      badge: '', badgeColor: '#dc2626',
       images: ['megane-main.jpg','megane-01.jpg','megane-02.jpg','megane-03.jpg','megane-04.jpg','megane-05.jpg','megane-06.jpg','megane-07.jpg','megane-08.jpg','megane-09.jpg','megane-10.jpg','megane-11.jpg','megane-12.jpg','megane-13.jpg','megane-14.jpg','megane-15.jpg','megane-16.jpg'],
-      description: "Berline élégante et confortable, la Renault Megane offre une conduite dynamique et un habitacle spacieux. Disponible en modèles 2021 et 2022, diesel avec boîte manuelle.",
-      specs: { 'Carrosserie':'Berline','Carburant':'Diesel','Transmission':'Manuelle','Cylindrée':'1.5 dCi','Puissance fiscale':'6 CV','Kilométrage':'115 000 km (2021) / 46 000 km (2022)','Année':'2021 & 2022','Portes':'5','Places':'5','Couleur':'Gris','Consommation':'6,0 L/100 km','État':'Excellent','Garantie':'Disponible' }
+      description: "Berline élégante et confortable, la Renault Megane offre une conduite dynamique et un habitacle spacieux. Modèle 2022, diesel avec boîte manuelle.",
+      specs: { 'Carrosserie':'Berline','Carburant':'Diesel','Transmission':'Manuelle','Cylindrée':'1.5 dCi','Puissance fiscale':'6 CV','Kilométrage':'46 000 km','Année':'2022','Portes':'5','Places':'5','Couleur':'Gris','Consommation':'6,0 L/100 km','État':'Excellent','Garantie':'Disponible' }
     },
     evoque: {
       marque: 'Range Rover', modele: 'Sport', titre: 'Range Rover Sport', sousTitre: 'Modèle 2019',
