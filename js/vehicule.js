@@ -45,7 +45,7 @@
       marque: 'Ford', modele: 'Kuga', titre: 'Ford Kuga', sousTitre: 'Modèle 2022',
       annee: '2022', prix: '216 000', carburant: 'Diesel', boite: 'Manuelle', km: '124 000 km',
       badge: '', badgeColor: '#dc2626',
-      images: ['kuga-01.jpg','kuga-02.jpg','kuga-03.jpg','kuga-04.jpg','kuga-05.jpg'],
+      images: ['kuga-main.jpg','kuga-01.jpg','kuga-02.jpg','kuga-03.jpg','kuga-04.jpg','kuga-05.jpg'],
       description: "SUV compact moderne et polyvalent, le Ford Kuga séduit par son design dynamique, son habitacle spacieux et ses équipements technologiques avancés. Motorisation diesel sobre avec boîte manuelle.",
       specs: { 'Carrosserie':'SUV','Carburant':'Diesel','Transmission':'Manuelle','Cylindrée':'1.5 EcoBlue','Puissance fiscale':'6 CV','Kilométrage':'124 000 km','Année':'2022','Portes':'5','Places':'5','Couleur':'Noir','Consommation':'5,8 L/100 km','État':'Très bon','Garantie':'Disponible' }
     },
