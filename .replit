@@ -1,4 +1,4 @@
-modules = ["python-3.11"]
+modules = ["nodejs-20", "python-3.11"]
 [nix]
 channel = "stable-25_05"
 
@@ -32,3 +32,4 @@ outputType = "webview"
 [[ports]]
 localPort = 5000
 externalPort = 80
+ru
