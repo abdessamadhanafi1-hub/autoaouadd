@@ -37,7 +37,7 @@
       marque: 'Ford', modele: 'Focus', titre: 'Ford Focus', sousTitre: 'Modèle 2021',
       annee: '2021', prix: '172 000', carburant: 'Diesel', boite: 'Manuelle', km: '112 000 km',
       badge: '', badgeColor: '#dc2626',
-      images: ['3be15352-5fcb-4aee-97bf-af1924ca9250.jpg','focus-01.jpg','focus-02.jpg','focus-03.jpg','focus-04.jpg','focus-05.jpg','focus-06.jpg'],
+      images: ['focus-main.jpg','focus-01.jpg','focus-02.jpg','focus-03.jpg','focus-04.jpg','focus-05.jpg','focus-06.jpg'],
       description: "Compacte polyvalente et fiable, la Ford Focus offre un excellent comportement routier et un habitacle confortable. Motorisation diesel sobre avec boîte manuelle, idéale au quotidien comme sur route.",
       specs: { 'Carrosserie':'Compacte','Carburant':'Diesel','Transmission':'Manuelle','Cylindrée':'1.5 TDCi','Puissance fiscale':'6 CV','Kilométrage':'112 000 km','Année':'2021','Portes':'5','Places':'5','Couleur':'Gris Argent','Consommation':'5,5 L/100 km','État':'Très bon','Garantie':'Disponible' }
     },
