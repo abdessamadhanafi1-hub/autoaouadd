@@ -12,7 +12,7 @@
     megane: {
       marque: 'Renault', modele: 'Megane', titre: 'Renault Megane', sousTitre: 'Modèles 2021 & 2022',
       annee: '2021-2022', prix: '190 000', carburant: 'Diesel', boite: 'Manuelle', km: '115 000 km (2021) / 46 000 km (2022)',
-      badge: '', badgeColor: '#dc2626',
+      badge: 'Vendu (2021)', badgeColor: '#374151',
       images: ['39a1d448-032e-4dc3-b085-735ddd733eb6.jpg','megane-01.jpg','megane-02.jpg','megane-03.jpg','megane-04.jpg','megane-05.jpg','megane-06.jpg','megane-07.jpg','megane-08.jpg','megane-09.jpg','megane-10.jpg','megane-11.jpg','megane-12.jpg','megane-13.jpg','megane-14.jpg','megane-15.jpg','megane-16.jpg'],
       description: "Berline élégante et confortable, la Renault Megane offre une conduite dynamique et un habitacle spacieux. Disponible en modèles 2021 et 2022, diesel avec boîte manuelle.",
       specs: { 'Carrosserie':'Berline','Carburant':'Diesel','Transmission':'Manuelle','Cylindrée':'1.5 dCi','Puissance fiscale':'6 CV','Kilométrage':'115 000 km (2021) / 46 000 km (2022)','Année':'2021 & 2022','Portes':'5','Places':'5','Couleur':'Gris','Consommation':'6,0 L/100 km','État':'Excellent','Garantie':'Disponible' }
@@ -42,12 +42,12 @@
       specs: { 'Carrosserie':'Compacte','Carburant':'Diesel','Transmission':'Manuelle','Cylindrée':'1.5 TDCi','Puissance fiscale':'6 CV','Kilométrage':'112 000 km','Année':'2021','Portes':'5','Places':'5','Couleur':'Gris Argent','Consommation':'5,5 L/100 km','État':'Très bon','Garantie':'Disponible' }
     },
     kuga: {
-      marque: 'Ford', modele: 'Kuga', titre: 'Ford Kuga', sousTitre: 'Modèle 2021',
-      annee: '2021', prix: '172 000', carburant: 'Diesel', boite: 'Manuelle', km: '112 000 km',
+      marque: 'Ford', modele: 'Kuga', titre: 'Ford Kuga', sousTitre: 'Modèle 2022',
+      annee: '2022', prix: '216 000', carburant: 'Diesel', boite: 'Manuelle', km: '12 400 km',
       badge: '', badgeColor: '#dc2626',
       images: ['kuga-01.jpg','kuga-02.jpg','kuga-03.jpg','kuga-04.jpg','kuga-05.jpg'],
       description: "SUV compact moderne et polyvalent, le Ford Kuga séduit par son design dynamique, son habitacle spacieux et ses équipements technologiques avancés. Motorisation diesel sobre avec boîte manuelle.",
-      specs: { 'Carrosserie':'SUV','Carburant':'Diesel','Transmission':'Manuelle','Cylindrée':'1.5 EcoBlue','Puissance fiscale':'6 CV','Kilométrage':'112 000 km','Année':'2021','Portes':'5','Places':'5','Couleur':'Noir','Consommation':'5,8 L/100 km','État':'Très bon','Garantie':'Disponible' }
+      specs: { 'Carrosserie':'SUV','Carburant':'Diesel','Transmission':'Manuelle','Cylindrée':'1.5 EcoBlue','Puissance fiscale':'6 CV','Kilométrage':'12 400 km','Année':'2022','Portes':'5','Places':'5','Couleur':'Noir','Consommation':'5,8 L/100 km','État':'Très bon','Garantie':'Disponible' }
     },
     tucson: {
       marque: 'Hyundai', modele: 'Tucson', titre: 'Hyundai Tucson', sousTitre: 'Modèle 2020',

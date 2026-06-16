@@ -5,6 +5,14 @@ import os
 PORT = 5000
 DIRECTORY = os.path.dirname(os.path.abspath(__file__))
 
+ALLOWED_PREFIXES = (
+    os.path.join(DIRECTORY, 'pages'),
+    os.path.join(DIRECTORY, 'images'),
+    os.path.join(DIRECTORY, 'css'),
+    os.path.join(DIRECTORY, 'js'),
+    os.path.join(DIRECTORY, 'fonts'),
+)
+
 class ThreadingServer(socketserver.ThreadingMixIn, socketserver.TCPServer):
     allow_reuse_address = True
     daemon_threads = True
@@ -24,6 +32,15 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         elif path.startswith('/vehicule/') and not path.startswith('/pages/'):
             self.path = '/pages' + path
         super().do_GET()
+
+    def translate_path(self, path):
+        resolved = super().translate_path(path)
+        real = os.path.realpath(resolved)
+        for prefix in ALLOWED_PREFIXES:
+            if real.startswith(prefix):
+                return resolved
+        self.send_error(404)
+        return None
 
     def log_message(self, format, *args):
         if args and len(args) >= 2 and '404' in str(args[1]):
