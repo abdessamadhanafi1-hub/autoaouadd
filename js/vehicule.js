@@ -13,7 +13,7 @@
       marque: 'Renault', modele: 'Megane', titre: 'Renault Megane', sousTitre: 'Modèles 2021 & 2022',
       annee: '2021-2022', prix: '190 000', carburant: 'Diesel', boite: 'Manuelle', km: '115 000 km (2021) / 46 000 km (2022)',
       badge: 'Vendu (2021)', badgeColor: '#374151',
-      images: ['39a1d448-032e-4dc3-b085-735ddd733eb6.jpg','megane-01.jpg','megane-02.jpg','megane-03.jpg','megane-04.jpg','megane-05.jpg','megane-06.jpg','megane-07.jpg','megane-08.jpg','megane-09.jpg','megane-10.jpg','megane-11.jpg','megane-12.jpg','megane-13.jpg','megane-14.jpg','megane-15.jpg','megane-16.jpg'],
+      images: ['megane-main.jpg','megane-01.jpg','megane-02.jpg','megane-03.jpg','megane-04.jpg','megane-05.jpg','megane-06.jpg','megane-07.jpg','megane-08.jpg','megane-09.jpg','megane-10.jpg','megane-11.jpg','megane-12.jpg','megane-13.jpg','megane-14.jpg','megane-15.jpg','megane-16.jpg'],
       description: "Berline élégante et confortable, la Renault Megane offre une conduite dynamique et un habitacle spacieux. Disponible en modèles 2021 et 2022, diesel avec boîte manuelle.",
       specs: { 'Carrosserie':'Berline','Carburant':'Diesel','Transmission':'Manuelle','Cylindrée':'1.5 dCi','Puissance fiscale':'6 CV','Kilométrage':'115 000 km (2021) / 46 000 km (2022)','Année':'2021 & 2022','Portes':'5','Places':'5','Couleur':'Gris','Consommation':'6,0 L/100 km','État':'Excellent','Garantie':'Disponible' }
     },
