@@ -53,7 +53,7 @@
       marque: 'Hyundai', modele: 'Tucson', titre: 'Hyundai Tucson', sousTitre: 'Modèle 2020',
       annee: '2020', prix: '245 000', carburant: 'Diesel', boite: 'Manuelle', km: '124 000 km',
       badge: 'En Vedette', badgeColor: '#dc2626',
-      images: ['90cf911b-9d4f-4d31-a96e-54ea7160fd7a.jpg','tucson-01.jpg','tucson-02.jpg','tucson-03.jpg','tucson-04.jpg','tucson-05.jpg','tucson-06.jpg','tucson-07.jpg','tucson-08.jpg','tucson-09.jpg','tucson-10.jpg','tucson-11.jpg','tucson-12.jpg','tucson-13.jpg','tucson-14.jpg','tucson-15.jpg','tucson-16.jpg'],
+      images: ['tucson-main.jpg','tucson-01.jpg','tucson-02.jpg','tucson-03.jpg','tucson-04.jpg','tucson-05.jpg','tucson-06.jpg','tucson-07.jpg','tucson-08.jpg','tucson-09.jpg','tucson-10.jpg','tucson-11.jpg','tucson-12.jpg','tucson-13.jpg','tucson-14.jpg','tucson-15.jpg','tucson-16.jpg'],
       description: "SUV spacieux et moderne, le Hyundai Tucson conjugue confort, technologie et fiabilité. Motorisation diesel manuelle, idéale pour la famille et les longs trajets.",
       specs: { 'Carrosserie':'SUV','Carburant':'Diesel','Transmission':'Manuelle','Cylindrée':'1.6 CRDi','Puissance fiscale':'6 CV','Kilométrage':'124 000 km','Année':'2020','Portes':'5','Places':'5','Couleur':'Gris','Consommation':'5,8 L/100 km','État':'Excellent','Garantie':'Disponible' }
     },
