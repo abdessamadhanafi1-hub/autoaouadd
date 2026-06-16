@@ -29,7 +29,7 @@
       marque: 'Audi', modele: 'Q3', titre: 'Audi Q3', sousTitre: 'Modèle 2019',
       annee: '2019', prix: '274 000', carburant: 'Diesel', boite: 'Automatique', km: '103 000 km',
       badge: 'En Vedette', badgeColor: '#dc2626',
-      images: ['4274a0ed-1491-4ddd-be1b-108c57868bc3.jpg','q3-01.jpg','q3-02.jpg','q3-03.jpg','q3-04.jpg','q3-05.jpg','q3-06.jpg','q3-07.jpg','q3-08.jpg','q3-09.jpg','q3-10.jpg'],
+      images: ['q3-main.jpg','q3-01.jpg','q3-02.jpg','q3-03.jpg','q3-04.jpg','q3-05.jpg','q3-06.jpg','q3-07.jpg','q3-08.jpg','q3-09.jpg','q3-10.jpg'],
       description: "SUV compact premium allemand, l'Audi Q3 séduit par sa qualité de fabrication, son cockpit numérique et son comportement routier raffiné. Diesel automatique.",
       specs: { 'Carrosserie':'SUV Premium','Carburant':'Diesel','Transmission':'Automatique','Cylindrée':'2.0 TDI','Puissance fiscale':'8 CV','Kilométrage':'103 000 km','Année':'2019','Portes':'5','Places':'5','Couleur':'Gris','Consommation':'6,5 L/100 km','État':'Excellent','Garantie':'Disponible' }
     },
